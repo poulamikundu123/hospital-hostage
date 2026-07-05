@@ -15,8 +15,8 @@ When a loved one is hospitalized, families are thrust into an overwhelming, high
 
 ---
 
-## 💡 The Solution: Bedside Bridge
-**Bedside Bridge** is an empathetic, AI-powered companion designed to demystify the hospital stay. It translates complex, real-time medical updates into simple, actionable information, prepares patients for structured bedside discussions with their care team, and maintains a shared family feed so that everyone stays aligned.
+## 💡 The Solution: Hospital_hostage
+**Hospital_hostage** is an empathetic, AI-powered companion designed to demystify the hospital stay. It translates complex, real-time medical updates into simple, actionable information, prepares patients for structured bedside discussions with their care team, and maintains a shared family feed so that everyone stays aligned.
 
 **Key Principles:**
 *   **Explain, Not Diagnose:** Demystify charts and documents without providing medical diagnoses or replacing professional clinical judgment.

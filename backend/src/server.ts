@@ -224,7 +224,7 @@ CLINICAL DETERMINATION OF MEDICAL NECESSITY:
 We respectfully request an expedited peer-to-peer review given the acuity of this presentation, and ask that the treating physician be contacted directly to discuss the clinical picture. We would appreciate a response as soon as possible given the time-sensitive nature of the diagnostic question, and are happy to provide any additional documentation needed.
 
 Sincerely,
-Sarah Chen (Patient) — Draft prepared with Bedside Bridge, for review before sending`,
+Sarah Chen (Patient) — Draft prepared with Hospital_hostage, for review before sending`,
       familySimplified: "The insurance company initially denied pre-authorization for Sarah's abdominal CT scan pending further review. We've prepared a draft appeal letter requesting an expedited peer-to-peer review, which we'll review with the hospital's billing team before sending.",
       status: "Appealing"
     }
@@ -482,7 +482,7 @@ app.post("/api/case/add-lab", async (req, res) => {
     }
   }
 
-  const systemInstruction = `You are the Lab Translator Agent, part of the Bedside Bridge Companion System.
+  const systemInstruction = `You are the Lab Translator Agent, part of the Hospital_hostage Companion System.
 Your goal is to translate complex laboratory results into plain, accessible language for a patient or family member who isn't medically trained.
 Analyze the provided lab, its value, unit, reference range, and diagnostic context.
 Provide:
@@ -578,7 +578,7 @@ app.post("/api/case/add-med", async (req, res) => {
   // Get active meds for interactions
   const activeMedsList = activeCase.medications.filter(m => m.status === "Active").map(m => `${m.name} (${m.dose})`).join(", ");
 
-  const systemInstruction = `You are the Medication Companion Agent, part of the Bedside Bridge Companion System.
+  const systemInstruction = `You are the Medication Companion Agent, part of the Hospital_hostage Companion System.
 Your job is to help a patient or family understand a newly started medication in plain language, and to prepare good questions for the nurse or pharmacist.
 Analyze the medication name, dose, frequency, and current active medication list: [${activeMedsList}].
 
@@ -671,7 +671,7 @@ app.post("/api/case/add-insurance-dispute", async (req, res) => {
     return res.status(400).json({ error: "Procedure name and denied reason are required." });
   }
 
-  const systemInstruction = `You are the Insurance Draft Assistant, part of the Bedside Bridge Companion System.
+  const systemInstruction = `You are the Insurance Draft Assistant, part of the Hospital_hostage Companion System.
 Your job is to help a patient or family draft a clear, well-organized appeal letter in response to an insurance denial, for them to review, edit, and send themselves (or hand to a hospital billing advocate).
 Take the procedure name, CPT/billing code, insurance provider, plan type, and denied reason, and produce a helpful draft.
 
@@ -759,7 +759,7 @@ app.post("/api/case/get-rights-advice", async (req, res) => {
     return res.status(400).json({ error: "Category is required." });
   }
 
-  const systemInstruction = `You are the Rights & Resources Guide, part of the Bedside Bridge Companion System.
+  const systemInstruction = `You are the Rights & Resources Guide, part of the Hospital_hostage Companion System.
 Your role is to help patients and families understand what general patient-rights resources exist and how to raise a concern clearly and calmly with their care team.
 Analyze the user's issue or category (such as: Understanding a Discharge Plan, Requesting a Second Opinion, Requesting Medical Records, Raising a Safety Concern).
 
@@ -842,7 +842,7 @@ app.post("/api/case/orchestrate", async (req, res) => {
     return res.status(400).json({ error: "Query or voice note transcript is required." });
   }
 
-  const systemInstruction = `You are the Bedside Bridge Orchestrator Agent.
+  const systemInstruction = `You are the Hospital_hostage Orchestrator Agent.
 Your task is to listen to raw bedside updates, voice note transcripts, or family notes, and decide which specialized agent should help explain it.
 You then coordinate a plain-language, informational response — never a clinical or legal determination.
 
