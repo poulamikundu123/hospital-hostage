@@ -2,7 +2,7 @@
 
 > **Empowering patients and families with clarity, confidence, and better bedside conversations.**
 
-[![Project Workflow](./docs/assets/workflow.jpg)](./docs/assets/workflow.jpg)
+
 
 ---
 
@@ -29,6 +29,8 @@ The system is structured as a React client communicating with a Node.js Express 
 ### Architecture Diagram
 [![Architecture Diagram](./docs/assets/architecture.jpg)](./docs/assets/architecture.jpg)
 
+### Project Worflow
+[![Project Workflow](./docs/assets/workflow.jpg)](./docs/assets/workflow.jpg)
 ### Core Components
 
 1.  **Frontend (React + Tailwind CSS + Vite):**
