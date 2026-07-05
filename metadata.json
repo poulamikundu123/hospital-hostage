@@ -1,0 +1,6 @@
+{
+  "name": "Hospital_hostage",
+  "description": "A multi-agent AI companion that helps patients and families understand lab results, medications, and insurance paperwork in plain language, and prepares clear questions and draft materials to bring to their care team. Informational only — not a substitute for medical or legal advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
