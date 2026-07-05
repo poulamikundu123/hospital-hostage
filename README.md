@@ -9,6 +9,10 @@
 ## 📌 The Problem
 When a loved one is hospitalized, families are thrust into an overwhelming, high-stress environment dominated by complex medical jargon, opaque terminology, confusing lab results, complex medication updates, and sudden insurance pre-authorization denials. Patients and their families often feel like "hostages" to an intimidating healthcare system—unable to understand clinical decisions, unsure what questions to ask, and disconnected from family members waiting at home for updates.
 
+<p align="center">
+  <img src="./docs/assets/problem.jpg" alt="The Problem" width="600" />
+</p>
+
 ---
 
 ## 💡 The Solution: Bedside Bridge
@@ -27,10 +31,14 @@ When a loved one is hospitalized, families are thrust into an overwhelming, high
 The system is structured as a React client communicating with a Node.js Express server powered by Google Gemini AI.
 
 ### Architecture Diagram
-[![Architecture Diagram](./docs/assets/architecture.jpg)](./docs/assets/architecture.jpg)
+<p align="center">
+  <img src="./docs/assets/architecture.jpg" alt="Architecture Diagram" width="700" />
+</p>
 
-### Project Worflow
-[![Project Workflow](./docs/assets/workflow.jpg)](./docs/assets/workflow.jpg)
+### Project Workflow
+<p align="center">
+  <img src="./docs/assets/workflow.jpg" alt="Project Workflow" width="700" />
+</p>
 ### Core Components
 
 1.  **Frontend (React + Tailwind CSS + Vite):**
